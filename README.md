@@ -1,7 +1,7 @@
 <!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. -->
 # lean-dutch-law
 
-[![VLRS](https://img.shields.io/endpoint?url=https%3A%2F%2Fvlrs.org%2Ffeed%2Fbadges%2Fnetherlands-dutch-law.json)](https://vlrs.org/feed/netherlands-dutch-law)
+[![VLRS](https://img.shields.io/endpoint?url=https%3A%2F%2Fcheckablelaw.org%2Fstandards%2Fvlrs%2Ffeed%2Fbadges%2Fnetherlands-dutch-law.json)](https://checkablelaw.org/standards/vlrs/feed/netherlands-dutch-law)
 
 Every Dutch national regeling in force on 2026-12-09, from the Grondwet to ministeriële
 regelingen and treaties, turned into Lean 4 data: its structure and its tagged
